@@ -88,3 +88,7 @@
   name: "GTK"
 - id: qt
   name: "Qt"
+- id: auto-zoom
+  name: "Auto Zoom"
+- id: ai-captions
+  name: "AI Captions"
