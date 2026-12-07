@@ -30,6 +30,8 @@
   name: "Screenshot"
 - id: annotation
   name: "Annotation"
+- id: privacy
+  name: "Privacy"
 - id: async-video
   name: "Async Video"
 - id: video-editing
