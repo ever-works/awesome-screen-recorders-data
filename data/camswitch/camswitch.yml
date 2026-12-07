@@ -1,0 +1,13 @@
+name: "CamSwitch"
+description: "CamSwitch is a multi-camera recording studio for Apple silicon Macs. It records the screen and several cameras in one take, saves each camera as its own file, can stream live, and edits recordings through their transcript. It is a one-time purchase with a seven-day trial."
+source_url: "https://camswitch.app/"
+category: "Screen Recorders"
+tags:
+  - "paid"
+  - "macos"
+  - "screen-recording"
+  - "video-editor"
+  - "live-streaming"
+icon_url: "https://icons.duckduckgo.com/ip3/camswitch.app.ico"
+markdown: "## Pricing\n\nPaid: $69 one-time, with a seven-day trial. Requires macOS 26 or later on Apple silicon.\n\n## Links\n\n- Website: <https://camswitch.app/>\n- Download: <https://camswitch.app/download/>\n- Pricing: <https://camswitch.app/pricing/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 17:00"
